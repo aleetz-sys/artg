@@ -1,0 +1,21 @@
+{
+  "opening": "Imagine to have all your tool",
+  "prompt": "Create a neo goth model for a clothing brand.",
+  "status": "Asian neo goth model portrait",
+  "tagline": "The AI powered platform for modern creatives",
+  "paper": "#E7E7E7",
+  "ink": "#0F0F0F",
+  "seed": 17,
+  "media": "media",
+  "focus": {
+    "29": [
+      0.5,
+      0.29
+    ],
+    "30": [
+      0.5,
+      0.386
+    ]
+  },
+  "labels": {}
+}

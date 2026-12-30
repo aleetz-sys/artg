@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.cpp text eol=lf
+art/*.json -diff
+scene.json text eol=lf
+*.npz binary
+*.jpg binary
+*.m4a binary

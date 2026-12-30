@@ -1,0 +1,36 @@
+# Build and development files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+*.pyd
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# Local previews and exports
+preview/
+previews/
+check/
+frames/
+*.mp4
+*.mov
+*.zip
+
+# Personal media and generated files
+/media/
+/art/photos/
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.aac
+.ipynb_checkpoints/
+/overrides/
